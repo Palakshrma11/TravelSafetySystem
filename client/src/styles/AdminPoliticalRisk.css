@@ -1,0 +1,237 @@
+.admin-political-page {
+  min-height: 100vh;
+  padding: 45px 7%;
+  background: #f3f7fb;
+  color: #172b4d;
+  font-family: Arial, sans-serif;
+  margin-left: 260px;
+width: calc(100% - 260px);
+box-sizing: border-box;
+}
+
+.admin-political-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.admin-political-header span {
+  color: #0d9488;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.admin-political-header h1 {
+  font-size: 36px;
+  margin: 12px 0;
+  color: #102a43;
+}
+
+.admin-political-header p {
+  color: #64748b;
+}
+
+.admin-political-message {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 14px;
+  background: #dff7ed;
+  color: #087443;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.admin-political-form {
+  max-width: 850px;
+  margin: 30px auto 55px;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
+}
+
+.admin-political-form h2 {
+  margin-bottom: 25px;
+  color: #102a43;
+}
+
+.admin-political-form label {
+  display: block;
+  margin: 17px 0 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.admin-political-form input,
+.admin-political-form select,
+.admin-political-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dbe3ed;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #fbfdff;
+  box-sizing: border-box;
+}
+
+.admin-political-form input:focus,
+.admin-political-form select:focus,
+.admin-political-form textarea:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.admin-political-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.admin-political-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.admin-political-actions button {
+  padding: 13px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #0d9488;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-political-actions button:hover {
+  background: #087f75;
+  transform: translateY(-2px);
+}
+
+.admin-political-actions button[type="button"] {
+  background: #64748b;
+}
+
+.admin-political-list {
+  margin-top: 45px;
+}
+
+.admin-political-list > h2 {
+  margin-bottom: 25px;
+  color: #102a43;
+}
+
+.admin-political-empty {
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.admin-political-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.admin-political-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e7edf4;
+}
+
+.admin-political-card h3 {
+  margin: 16px 0;
+  color: #102a43;
+}
+
+.admin-political-card h4 {
+  margin: 18px 0 8px;
+  color: #334155;
+}
+
+.admin-political-card p,
+.admin-political-card li {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.admin-political-card ul {
+  padding-left: 20px;
+}
+
+.political-badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.political-badge.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.political-badge.moderate {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.political-badge.high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.admin-political-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #0d9488;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-political-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.admin-political-card-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-political-card-actions button:last-child {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .admin-political-page {
+    padding: 30px 5%;
+  }
+
+  .admin-political-header h1 {
+    font-size: 27px;
+  }
+
+  .admin-political-form {
+    padding: 22px;
+  }
+
+  .admin-political-actions {
+    flex-direction: column;
+  }
+}

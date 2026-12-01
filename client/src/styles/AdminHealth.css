@@ -1,0 +1,300 @@
+/* ================================
+   GLOBAL WIDTH FIX
+================================ */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ================================
+   ADMIN HEALTH PAGE
+================================ */
+
+.admin-health-page {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 45px 7%;
+  background: #f4f9fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #17324d;
+  box-sizing: border-box;
+  margin-left: 260px;
+width: calc(100% - 260px);
+box-sizing: border-box;
+}
+
+/* HEADER */
+
+.admin-health-header {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.admin-health-header h1 {
+  font-size: 32px;
+  color: #102a43;
+  margin-bottom: 8px;
+}
+
+.admin-health-header p {
+  color: #718096;
+}
+
+/* MESSAGE */
+
+.admin-health-message {
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  background: #ccfbf1;
+  color: #115e59;
+  font-weight: 600;
+}
+
+/* ================================
+   FORM
+================================ */
+
+.admin-health-form {
+  display: block;
+  width: 100%;
+  max-width: none;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.07);
+  margin-bottom: 45px;
+}
+
+.admin-health-form h2 {
+  color: #102a43;
+  margin-bottom: 25px;
+}
+
+.admin-health-form input,
+.admin-health-form select,
+.admin-health-form textarea {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border: 1px solid #dce7e9;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fbfefe;
+  color: #17324d;
+}
+
+.admin-health-form input:focus,
+.admin-health-form select:focus,
+.admin-health-form textarea:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.admin-health-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.admin-health-form label {
+  display: block;
+  margin-bottom: 10px;
+  color: #17324d;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+
+.admin-health-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-health-btn {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 9px;
+  background: #087e83;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-health-btn:hover {
+  background: #065f63;
+  transform: translateY(-2px);
+}
+
+.admin-health-btn.cancel {
+  background: #64748b;
+}
+
+.admin-health-btn.cancel:hover {
+  background: #475569;
+}
+
+/* ================================
+   HEALTH RECORD LIST
+================================ */
+
+.admin-health-list {
+  display: block;
+  width: 100%;
+  max-width: none;
+}
+
+.admin-health-list h2 {
+  color: #102a43;
+  margin-bottom: 22px;
+}
+
+.admin-health-card {
+  width: 100%;
+  background: white;
+  padding: 25px;
+  margin-bottom: 18px;
+  border: 1px solid #e2eeee;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(16, 42, 67, 0.04);
+  transition: 0.3s;
+}
+
+.admin-health-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(16, 42, 67, 0.08);
+}
+
+.admin-health-card h3 {
+  color: #17324d;
+  margin-bottom: 12px;
+}
+
+.admin-health-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* RISK BADGES */
+
+.admin-health-card .risk-badge {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.risk-badge.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.risk-badge.moderate {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.risk-badge.high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* CARD BUTTONS */
+
+.admin-health-card button {
+  padding: 9px 18px;
+  margin: 8px 8px 0 0;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.admin-health-card button:last-child {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* EMPTY MESSAGE */
+
+.admin-health-empty {
+  width: 100%;
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  color: #718096;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 650px) {
+  .admin-health-page {
+    width: 100%;
+    padding: 30px 5%;
+  }
+
+  .admin-health-form {
+    padding: 22px;
+  }
+
+  .admin-health-header h1 {
+    font-size: 26px;
+  }
+
+  .admin-health-card {
+    padding: 20px;
+  }
+}
+
+/* FORCE ADMIN HEALTH TO FULL BROWSER WIDTH */
+
+.admin-health-page {
+  position: relative;
+  display: block;
+  width: 100vw !important;
+  max-width: 100vw !important;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 45px 7%;
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
+  background: #f4f9fa;
+}
+
+.admin-health-page .admin-health-header,
+.admin-health-page .admin-health-message,
+.admin-health-page .admin-health-form,
+.admin-health-page .admin-health-list,
+.admin-health-page .admin-health-card,
+.admin-health-page .admin-health-empty {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box;
+}

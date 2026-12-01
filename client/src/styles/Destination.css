@@ -1,0 +1,837 @@
+.destination-page {
+  min-height: 100vh;
+  background: #f4f9fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #17324d;
+}
+
+.destination-navbar {
+  height: 78px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.destination-logo {
+  color: #103b50;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.back-home {
+  color: #0d9488;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.destination-header {
+  padding: 75px 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #102a43, #087e83);
+  color: white;
+}
+
+.destination-header span {
+  color: #5eead4;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.destination-header h1 {
+  font-size: 43px;
+  margin: 18px 0;
+  text-transform: capitalize;
+}
+
+.destination-header p {
+  color: #d5e7e9;
+  font-size: 16px;
+}
+
+.destination-content {
+  max-width: 1150px;
+  margin: -25px auto 0;
+  padding: 0 25px 70px;
+  position: relative;
+}
+
+.destination-info-card {
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(16, 42, 67, 0.08);
+  text-align: center;
+}
+
+.destination-icon {
+  font-size: 42px;
+}
+
+.destination-info-card h2 {
+  color: #102a43;
+  font-size: 27px;
+  margin: 12px 0;
+  text-transform: capitalize;
+}
+
+.destination-info-card p {
+  color: #718096;
+}
+
+.risk-section {
+  margin-top: 55px;
+}
+
+.risk-section > h2 {
+  color: #102a43;
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.risk-section > p {
+  color: #718096;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.risk-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.risk-card {
+  background: white;
+  padding: 28px 20px;
+  border: 1px solid #e4eeee;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.risk-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(16, 42, 67, 0.08);
+  border-color: #9bd9d0;
+}
+
+.risk-card span {
+  font-size: 34px;
+}
+
+.risk-card h3 {
+  color: #17324d;
+  font-size: 17px;
+  margin: 17px 0 10px;
+}
+
+.risk-card p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .risk-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .destination-navbar {
+    padding: 0 5%;
+  }
+
+  .destination-header h1 {
+    font-size: 30px;
+  }
+
+  .risk-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-content {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+.weather-risk-card {
+  background: white;
+  padding: 30px;
+  margin-top: 25px;
+  border-radius: 18px;
+  border: 1px solid #e4eeee;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.06);
+}
+
+.risk-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.risk-heading > span {
+  font-size: 35px;
+}
+
+.risk-heading h3 {
+  margin: 0 0 5px;
+  color: #17324d;
+}
+
+.risk-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.risk-level,
+.risk-score {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #f4f9fa;
+  border-radius: 10px;
+}
+
+.risk-level strong,
+.risk-score strong {
+  font-size: 18px;
+}
+
+.weather-risk-card.low .risk-level strong {
+  color: #16a34a;
+}
+
+.weather-risk-card.moderate .risk-level strong {
+  color: #d97706;
+}
+
+.weather-risk-card.high .risk-level strong {
+  color: #dc2626;
+}
+
+.risk-recommendation {
+  background: #f0fdfa;
+  padding: 16px;
+  border-radius: 10px;
+  line-height: 1.6;
+  color: #17324d;
+}
+
+.weather-risk-card > small {
+  color: #718096;
+  line-height: 1.6;
+}
+
+.health-empty {
+  background: white;
+  padding: 30px;
+  margin-top: 20px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #e4eeee;
+}
+
+.health-empty span {
+  font-size: 35px;
+}
+
+.health-empty h3 {
+  color: #17324d;
+}
+
+.health-empty p {
+  color: #718096;
+  line-height: 1.7;
+}
+
+.health-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.health-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #e4eeee;
+}
+
+.health-card > span {
+  font-size: 30px;
+}
+
+.health-card h3 {
+  color: #17324d;
+}
+
+.health-card p,
+.health-card li {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.health-card h4 {
+  color: #17324d;
+}
+
+.health-low {
+  color: #16a34a;
+}
+
+.health-moderate {
+  color: #d97706;
+}
+
+.health-high {
+  color: #dc2626;
+}
+
+.health-card a {
+  color: #087e83;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 650px) {
+  .health-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   POLITICAL RISK ASSESSMENT
+================================= */
+
+.political-risk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.political-risk-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(15, 35, 60, 0.07);
+  transition: all 0.3s ease;
+}
+
+.political-risk-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(15, 35, 60, 0.13);
+  border-color: #0d9488;
+}
+
+.political-icon {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  background: #e0f2f1;
+  border-radius: 14px;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.political-risk-card h3 {
+  color: #142d4e;
+  font-size: 21px;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.political-badge {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.political-badge.low {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.political-badge.moderate {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.political-badge.high {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.political-risk-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.political-risk-card p strong {
+  color: #334155;
+}
+
+.political-risk-card h4 {
+  color: #142d4e;
+  font-size: 15px;
+  margin: 20px 0 10px;
+}
+
+.political-risk-card ul {
+  padding-left: 22px;
+  margin-bottom: 15px;
+}
+
+.political-risk-card li {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.political-risk-card small {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 18px;
+  padding-top: 13px;
+  border-top: 1px solid #e5eaf0;
+}
+
+.political-risk-card a {
+  display: inline-block;
+  color: #0d9488;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.political-risk-card a:hover {
+  color: #0f766e;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .political-risk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .political-risk-card {
+    padding: 20px;
+  }
+}
+
+/* =================================
+   GOVERNMENT TRAVEL ADVISORIES
+================================= */
+
+.advisory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.advisory-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(15, 35, 60, 0.07);
+  transition: all 0.3s ease;
+}
+
+.advisory-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(15, 35, 60, 0.13);
+  border-color: #0d9488;
+}
+
+.advisory-card > span {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  background: #e0f2f1;
+  border-radius: 14px;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.advisory-card h3 {
+  color: #142d4e;
+  font-size: 21px;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.advisory-low,
+.advisory-moderate,
+.advisory-high {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.advisory-low {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.advisory-moderate {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.advisory-high {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.advisory-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.advisory-card p strong {
+  color: #334155;
+}
+
+.advisory-card h4 {
+  color: #142d4e;
+  font-size: 15px;
+  margin: 20px 0 10px;
+}
+
+.advisory-card ul {
+  padding-left: 22px;
+  margin-bottom: 15px;
+}
+
+.advisory-card li {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.advisory-card small {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 18px;
+  padding-top: 13px;
+  border-top: 1px solid #e5eaf0;
+}
+
+.advisory-card a {
+  display: inline-block;
+  color: #0d9488;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.advisory-card a:hover {
+  color: #0f766e;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .advisory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .advisory-card {
+    padding: 20px;
+  }
+}
+
+/* ================================
+   NATURAL DISASTER RISK SECTION
+================================ */
+
+.disaster-risk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.disaster-risk-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+  transition: all 0.3s ease;
+}
+
+.disaster-risk-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+}
+
+.disaster-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  background: #ecfdf5;
+  border-radius: 14px;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.disaster-risk-card h3 {
+  color: #14213d;
+  font-size: 21px;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.disaster-badge {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.disaster-badge.low {
+  color: #047857;
+  background: #d1fae5;
+}
+
+.disaster-badge.moderate {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.disaster-badge.high {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.disaster-risk-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.disaster-risk-card p strong {
+  color: #334155;
+}
+
+.disaster-risk-card h4 {
+  color: #14213d;
+  font-size: 15px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.disaster-risk-card ul {
+  padding-left: 20px;
+  margin-bottom: 18px;
+}
+
+.disaster-risk-card ul li {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 5px;
+}
+
+.disaster-risk-card small {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.disaster-risk-card a {
+  display: inline-block;
+  color: #0d9488;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.disaster-risk-card a:hover {
+  color: #115e59;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .disaster-risk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .disaster-risk-card {
+    padding: 22px;
+  }
+
+  .disaster-risk-card h3 {
+    font-size: 19px;
+  }
+}
+
+/* OVERALL DESTINATION RISK ASSESSMENT */
+
+.overall-risk-section {
+  margin-top: 30px;
+}
+
+.overall-risk-card {
+  padding: 28px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.overall-risk-main {
+  text-align: center;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  background: #f1f5f9;
+}
+
+.overall-risk-main span {
+  font-size: 14px;
+  color: #475569;
+}
+
+.overall-risk-main h3 {
+  font-size: 32px;
+  margin: 10px 0;
+  font-weight: 800;
+}
+
+.overall-risk-main p {
+  color: #475569;
+  font-weight: 600;
+}
+
+.overall-risk-card.high .overall-risk-main {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.overall-risk-card.moderate .overall-risk-main {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.overall-risk-card.low .overall-risk-main {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.overall-risk-card.insufficient-data .overall-risk-main {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.overall-risk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.overall-risk-item {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.overall-risk-item h4 {
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.overall-risk-badge {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.overall-risk-badge.high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.overall-risk-badge.moderate {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.overall-risk-badge.low {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.overall-risk-badge.no-data {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.overall-risk-note {
+  margin-top: 18px;
+  padding: 14px;
+  background: #f8fafc;
+  border-left: 4px solid #64748b;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .overall-risk-card {
+    padding: 16px;
+  }
+
+  .overall-risk-main h3 {
+    font-size: 26px;
+  }
+}

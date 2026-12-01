@@ -1,0 +1,283 @@
+.admin-safety-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f3f7fb;
+}
+
+.admin-safety-page {
+  flex: 1;
+  min-width: 0;
+  margin-left: 260px;
+  padding: 35px;
+}
+
+.admin-safety-header {
+  margin-bottom: 28px;
+}
+
+.admin-safety-header h1 {
+  color: #123b55;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.admin-safety-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.admin-safety-message {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e0f2fe;
+  color: #075985;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.admin-safety-message button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.admin-safety-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.admin-safety-stat {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(15, 50, 70, 0.06);
+  border-left: 4px solid #0d9295;
+}
+
+.admin-safety-stat h3 {
+  font-size: 28px;
+  color: #087f8c;
+  margin: 0 0 8px;
+}
+
+.admin-safety-stat p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.admin-safety-reports-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px rgba(15, 50, 70, 0.06);
+}
+
+.admin-safety-reports-container h2 {
+  color: #123b55;
+  margin-bottom: 22px;
+  font-size: 22px;
+}
+
+.admin-no-reports {
+  text-align: center;
+  padding: 35px;
+  color: #64748b;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.admin-safety-report-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-safety-report-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.admin-safety-report-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.admin-safety-report-heading h3 {
+  color: #123b55;
+  font-size: 18px;
+  margin: 0 0 7px;
+}
+
+.admin-safety-report-heading span {
+  color: #087f8c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-report-date {
+  color: #64748b !important;
+  font-size: 12px !important;
+  white-space: nowrap;
+}
+
+.admin-report-details {
+  background: #f8fafc;
+  padding: 13px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.admin-report-details p {
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-report-details strong {
+  color: #243447;
+}
+
+.admin-report-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.admin-report-controls div,
+.admin-report-remarks {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-report-controls label,
+.admin-report-remarks label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.admin-report-controls select,
+.admin-report-remarks textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.admin-report-controls select:focus,
+.admin-report-remarks textarea:focus {
+  border-color: #0d9295;
+}
+
+.admin-report-remarks textarea {
+  resize: vertical;
+  margin-bottom: 18px;
+}
+
+.admin-report-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-report-actions button {
+  border: none;
+  padding: 11px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-report-save {
+  background: #087f8c;
+  color: #ffffff;
+}
+
+.admin-report-save:hover {
+  background: #075b68;
+}
+
+.admin-report-delete {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.admin-report-delete:hover {
+  background: #fecaca;
+}
+
+@media (max-width: 1100px) {
+  .admin-safety-report-list {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-safety-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-safety-page {
+    margin-left: 0;
+    padding: 22px 15px;
+  }
+
+  .admin-safety-header h1 {
+    font-size: 23px;
+  }
+
+  .admin-safety-reports-container {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-safety-summary {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .admin-safety-stat {
+    padding: 15px;
+  }
+
+  .admin-safety-stat h3 {
+    font-size: 23px;
+  }
+
+  .admin-report-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-report-actions {
+    flex-direction: column;
+  }
+
+  .admin-report-actions button {
+    width: 100%;
+  }
+
+  .admin-safety-report-heading {
+    flex-direction: column;
+  }
+}

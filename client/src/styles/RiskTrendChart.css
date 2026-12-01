@@ -1,0 +1,40 @@
+.risk-trend-container {
+  width: 100%;
+  margin: 30px 0;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.risk-trend-container h2 {
+  color: #173b63;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.risk-trend-container p {
+  color: #64748b;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.risk-trend-empty {
+  padding: 30px;
+  margin: 25px 0;
+  text-align: center;
+  background: #f8fafc;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .risk-trend-container {
+    padding: 15px;
+  }
+
+  .risk-trend-container h2 {
+    font-size: 21px;
+  }
+}

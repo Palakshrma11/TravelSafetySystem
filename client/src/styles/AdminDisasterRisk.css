@@ -1,0 +1,242 @@
+.admin-disaster-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #f3f7fa;
+  color: #17324d;
+  margin-left: 260px;
+width: calc(100% - 260px);
+box-sizing: border-box;
+}
+
+.admin-disaster-header {
+  margin-bottom: 30px;
+}
+
+.admin-disaster-header h1 {
+  font-size: 30px;
+  color: #123b55;
+  margin-bottom: 10px;
+}
+
+.admin-disaster-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.admin-disaster-message {
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  background: #e0f2fe;
+  color: #075985;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.admin-disaster-form,
+.admin-disaster-list {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(15, 45, 70, 0.07);
+  margin-bottom: 30px;
+}
+
+.admin-disaster-form h2,
+.admin-disaster-list h2 {
+  color: #123b55;
+  margin-bottom: 24px;
+  font-size: 22px;
+}
+
+.disaster-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.disaster-form-grid label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.disaster-form-grid input,
+.disaster-form-grid select,
+.disaster-form-grid textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d6e0e8;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.disaster-form-grid input:focus,
+.disaster-form-grid select:focus,
+.disaster-form-grid textarea:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.disaster-form-grid textarea {
+  resize: vertical;
+}
+
+.disaster-full-width {
+  grid-column: 1 / -1;
+}
+
+.disaster-form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.disaster-form-buttons button {
+  padding: 12px 22px;
+  background: #0f766e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.disaster-form-buttons button:hover {
+  background: #115e59;
+}
+
+.disaster-form-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.disaster-empty {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.disaster-admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.disaster-admin-card {
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  transition: 0.2s;
+}
+
+.disaster-admin-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(15, 45, 70, 0.08);
+}
+
+.disaster-admin-card h3 {
+  color: #123b55;
+  margin: 15px 0;
+}
+
+.disaster-admin-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin: 9px 0;
+}
+
+.disaster-admin-card ul {
+  padding-left: 20px;
+  color: #64748b;
+}
+
+.disaster-admin-card li {
+  margin-bottom: 6px;
+}
+
+.disaster-admin-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.disaster-admin-badge.low {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.disaster-admin-badge.moderate {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.disaster-admin-badge.high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.disaster-admin-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.disaster-admin-actions button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.disaster-admin-actions button:first-child {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.disaster-admin-actions button:last-child {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.disaster-admin-actions button:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 650px) {
+  .admin-disaster-page {
+    padding: 25px 5%;
+  }
+
+  .admin-disaster-header h1 {
+    font-size: 23px;
+  }
+
+  .disaster-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .disaster-full-width {
+    grid-column: auto;
+  }
+
+  .admin-disaster-form,
+  .admin-disaster-list {
+    padding: 20px;
+  }
+
+  .disaster-form-buttons {
+    flex-direction: column;
+  }
+}

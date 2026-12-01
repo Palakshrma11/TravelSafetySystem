@@ -1,0 +1,201 @@
+.admin-advisory-page {
+  min-height: 100vh;
+  padding: 45px 7%;
+  background: #f4f9fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #17324d;
+  margin-left: 260px;
+width: calc(100% - 260px);
+box-sizing: border-box;
+}
+
+.admin-advisory-header {
+  margin-bottom: 30px;
+}
+
+.admin-advisory-header h1 {
+  font-size: 32px;
+  color: #102a43;
+  margin-bottom: 8px;
+}
+
+.admin-advisory-header p {
+  color: #718096;
+}
+
+.admin-advisory-message {
+  padding: 14px 18px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  background: #ccfbf1;
+  color: #115e59;
+  font-weight: 600;
+}
+
+.admin-advisory-form {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.07);
+  margin-bottom: 45px;
+}
+
+.admin-advisory-form h2 {
+  color: #102a43;
+  margin-bottom: 25px;
+}
+
+.admin-advisory-form input,
+.admin-advisory-form select,
+.admin-advisory-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border: 1px solid #dce7e9;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  background: #fbfefe;
+  color: #17324d;
+}
+
+.admin-advisory-form input:focus,
+.admin-advisory-form select:focus,
+.admin-advisory-form textarea:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.admin-advisory-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.admin-advisory-form label {
+  display: block;
+  margin-bottom: 10px;
+  color: #17324d;
+  font-weight: 600;
+}
+
+.admin-advisory-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-advisory-btn {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 9px;
+  background: #087e83;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-advisory-btn:hover {
+  background: #065f63;
+  transform: translateY(-2px);
+}
+
+.admin-advisory-btn.cancel {
+  background: #64748b;
+}
+
+.admin-advisory-list h2 {
+  color: #102a43;
+  margin-bottom: 22px;
+}
+
+.admin-advisory-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 18px;
+  border: 1px solid #e2eeee;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(16, 42, 67, 0.04);
+  transition: 0.3s;
+}
+
+.admin-advisory-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(16, 42, 67, 0.08);
+}
+
+.admin-advisory-card h3 {
+  color: #17324d;
+  margin-bottom: 12px;
+}
+
+.admin-advisory-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.advisory-badge {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.advisory-badge.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.advisory-badge.moderate {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.advisory-badge.high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.admin-advisory-card button {
+  padding: 9px 18px;
+  margin: 8px 8px 0 0;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.admin-advisory-card button:last-child {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.admin-advisory-empty {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  color: #718096;
+}
+
+@media (max-width: 650px) {
+  .admin-advisory-page {
+    padding: 30px 5%;
+  }
+
+  .admin-advisory-form {
+    padding: 22px;
+  }
+
+  .admin-advisory-header h1 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,266 @@
+.emergency-page {
+  min-height: 100vh;
+  padding: 45px 7%;
+  background: #f3f8fa;
+  font-family: Arial, sans-serif;
+  color: #193548;
+}
+
+.emergency-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.emergency-header h1 {
+  font-size: 32px;
+  color: #123c50;
+  margin-bottom: 12px;
+}
+
+.emergency-header p {
+  color: #657985;
+  font-size: 15px;
+}
+
+.emergency-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.emergency-form-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(20, 60, 80, 0.08);
+  margin-bottom: 35px;
+}
+
+.emergency-form-card h2,
+.emergency-list-section h2 {
+  color: #123c50;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.emergency-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.emergency-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.emergency-field label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.emergency-field input,
+.emergency-field select {
+  padding: 12px;
+  border: 1px solid #ccdce2;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+}
+
+.emergency-field input:focus,
+.emergency-field select:focus {
+  border-color: #159eaa;
+}
+
+.primary-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.primary-contact input {
+  accent-color: #159eaa;
+  width: 17px;
+  height: 17px;
+}
+
+.emergency-form-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.save-contact-btn,
+.cancel-contact-btn,
+.edit-contact-btn,
+.delete-contact-btn {
+  border: none;
+  padding: 11px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.save-contact-btn {
+  background: #159eaa;
+  color: white;
+}
+
+.save-contact-btn:hover {
+  background: #117d89;
+}
+
+.cancel-contact-btn {
+  background: #e6ecef;
+  color: #34495e;
+}
+
+.emergency-list-section {
+  margin-top: 35px;
+}
+
+.emergency-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.emergency-contact-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e2ebee;
+  box-shadow: 0 4px 15px rgba(20, 60, 80, 0.05);
+}
+
+.contact-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #edf1f3;
+}
+
+.contact-card-header h3 {
+  color: #123c50;
+  margin-bottom: 7px;
+}
+
+.contact-card-header span {
+  color: #159eaa;
+  font-size: 13px;
+}
+
+.primary-badge {
+  background: #e4f7ed;
+  color: #218653 !important;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.contact-details {
+  padding: 15px 0;
+}
+
+.contact-details p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #526975;
+  overflow-wrap: anywhere;
+}
+
+.contact-details a {
+  color: #159eaa;
+  text-decoration: none;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+.contact-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-contact-btn {
+  background: #e3f3f5;
+  color: #117d89;
+}
+
+.delete-contact-btn {
+  background: #fff0f0;
+  color: #c0392b;
+}
+
+.edit-contact-btn:hover {
+  background: #ccebee;
+}
+
+.delete-contact-btn:hover {
+  background: #ffdddd;
+}
+
+.no-emergency-contacts {
+  text-align: center;
+  background: white;
+  padding: 45px 20px;
+  border-radius: 12px;
+  color: #657985;
+}
+
+.emergency-success {
+  background: #e9f8ef;
+  color: #237a49;
+  padding: 13px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+}
+
+.emergency-error {
+  background: #fff0f0;
+  color: #c0392b;
+  padding: 13px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+}
+
+.emergency-loading {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #159eaa;
+  font-size: 20px;
+}
+
+@media (max-width: 700px) {
+  .emergency-page {
+    padding: 25px 15px;
+  }
+
+  .emergency-header h1 {
+    font-size: 26px;
+  }
+
+  .emergency-form-card {
+    padding: 20px;
+  }
+
+  .emergency-form-grid,
+  .emergency-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card-header {
+    flex-wrap: wrap;
+  }
+}

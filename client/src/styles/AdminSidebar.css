@@ -1,0 +1,103 @@
+.admin-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #102a43;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 16px;
+  box-sizing: border-box;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.admin-sidebar-logo {
+  padding: 10px 12px 30px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.admin-sidebar-logo h2 {
+  font-size: 24px;
+  margin-bottom: 7px;
+  color: white;
+}
+
+.admin-sidebar-logo p {
+  color: #bcccdc;
+  font-size: 13px;
+}
+
+.admin-sidebar-nav {
+  margin-top: 28px;
+  flex: 1;
+}
+
+.admin-sidebar-nav h4 {
+  color: #829ab1;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin: 0 12px 15px;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  margin-bottom: 7px;
+  border-radius: 9px;
+  color: #d9e2ec;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.admin-nav-link span {
+  font-size: 18px;
+}
+
+.admin-nav-link:hover {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.admin-nav-link.active {
+  background: #2563a6;
+  color: white;
+  font-weight: 600;
+}
+
+.admin-sidebar-bottom {
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+.admin-logout-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #ffb4b4;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.admin-logout-btn:hover {
+  background: rgba(255,80,80,0.15);
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 220px;
+    padding: 20px 12px;
+  }
+}

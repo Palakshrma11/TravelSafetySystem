@@ -1,0 +1,303 @@
+.admin-dashboard {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px;
+  background: #f1f5f9;
+  box-sizing: border-box;
+  color: #1e293b;
+}
+
+/* Dashboard Header */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+  font-size: 32px;
+  color: #173b63;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #64748b;
+}
+
+.dashboard-header button,
+.dashboard-table-heading button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #173b63;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dashboard-header button:hover,
+.dashboard-table-heading button:hover {
+  background: #2563a6;
+}
+
+/* Section Headings */
+
+.dashboard-section-title {
+  margin: 30px 0 18px;
+  font-size: 23px;
+  color: #173b63;
+}
+
+/* KPI Cards */
+
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  border-left: 5px solid #2563a6;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.dashboard-stat-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.dashboard-stat-card p {
+  font-size: 32px;
+  font-weight: 700;
+  color: #173b63;
+  margin: 0;
+}
+
+/* Safety Report KPI Cards */
+
+.safety-report-stats .dashboard-stat-card {
+  border-left-width: 5px;
+}
+
+.safety-total {
+  border-left-color: #2563a6;
+}
+
+.safety-pending {
+  border-left-color: #f59e0b;
+}
+
+.safety-review {
+  border-left-color: #8b5cf6;
+}
+
+.safety-resolved {
+  border-left-color: #16a34a;
+}
+
+.safety-rejected {
+  border-left-color: #dc2626;
+}
+
+/* Risk Distribution */
+
+.risk-distribution-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.risk-distribution-card {
+  padding: 22px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.risk-distribution-card h3 {
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+.risk-distribution-card p {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.risk-distribution-card.high {
+  border-top: 5px solid #dc2626;
+}
+
+.risk-distribution-card.moderate {
+  border-top: 5px solid #f59e0b;
+}
+
+.risk-distribution-card.low {
+  border-top: 5px solid #16a34a;
+}
+
+.risk-distribution-card.insufficient-data {
+  border-top: 5px solid #64748b;
+}
+
+/* Risk Progress Bars */
+
+.risk-progress-track {
+  width: 100%;
+  height: 8px;
+  margin-top: 18px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.risk-progress-fill {
+  height: 100%;
+  background: #2563a6;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.risk-distribution-card.high .risk-progress-fill {
+  background: #dc2626;
+}
+
+.risk-distribution-card.moderate .risk-progress-fill {
+  background: #f59e0b;
+}
+
+.risk-distribution-card.low .risk-progress-fill {
+  background: #16a34a;
+}
+
+/* Table Heading */
+
+.dashboard-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.dashboard-table-heading .dashboard-section-title {
+  margin-bottom: 18px;
+}
+
+/* Tables */
+
+.recent-assessments-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.recent-assessments-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.recent-assessments-container th,
+.recent-assessments-container td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.recent-assessments-container th {
+  background: #f8fafc;
+  color: #173b63;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.recent-assessments-container td {
+  color: #475569;
+  font-size: 14px;
+}
+
+.recent-assessments-container tbody tr:hover {
+  background: #f8fafc;
+}
+
+.recent-assessments-container p {
+  color: #64748b;
+  padding: 10px;
+}
+
+/* Error */
+
+.dashboard-error {
+  padding: 20px;
+  color: #dc2626;
+  background: white;
+  border-radius: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+  .risk-distribution-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard {
+    padding: 18px;
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-header h1 {
+    font-size: 26px;
+  }
+
+  .dashboard-stats-grid,
+  .risk-distribution-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-table-heading button {
+    width: 100%;
+  }
+
+  .dashboard-section-title {
+    font-size: 20px;
+  }
+}
