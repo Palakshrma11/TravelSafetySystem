@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import API from "../api/axios.js";
 import "../styles/SafetyReports.css";
 
+
 function SafetyReports() {
   const [reports, setReports] = useState([]);
   const [loading, setLoading] = useState(false);
